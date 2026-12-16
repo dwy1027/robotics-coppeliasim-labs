@@ -24,3 +24,13 @@ Video to be added by the portfolio owner.
 ## Status
 
 Archived coursework and guided materials; simulator execution has not been revalidated.
+
+
+### Demonstration
+
+[Watch computer-vision-demo.mp4](demos/computer-vision-demo.mp4)
+
+
+### Demonstration
+
+[Watch yolov8-detection-demo.mp4](demos/yolov8-detection-demo.mp4)

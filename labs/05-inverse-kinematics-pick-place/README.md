@@ -21,3 +21,8 @@ Video to be added by the portfolio owner.
 ## Status
 
 Archived coursework and guided materials; simulator execution has not been revalidated.
+
+
+### Demonstration
+
+[Watch scara-pick-and-place.mp4](demos/scara-pick-and-place.mp4)

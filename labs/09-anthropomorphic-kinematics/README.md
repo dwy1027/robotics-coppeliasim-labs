@@ -26,3 +26,8 @@ Video to be added by the portfolio owner.
 ## Status
 
 Archived coursework and guided materials; simulator execution has not been revalidated.
+
+
+### Demonstration
+
+![Robot workspace visualization](demos/robot-workspace.png)

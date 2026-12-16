@@ -25,3 +25,8 @@ Video to be added by the portfolio owner.
 ## Status
 
 Archived coursework and guided materials; simulator execution has not been revalidated.
+
+
+### Demonstration
+
+[Watch scara-orientation-demo.mp4](demos/scara-orientation-demo.mp4)

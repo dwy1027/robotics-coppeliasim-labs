@@ -21,3 +21,8 @@ Video to be added by the portfolio owner.
 ## Status
 
 Archived coursework and guided materials; simulator execution has not been revalidated.
+
+
+### Demonstration
+
+[Watch poppy-ergo-jr-demo.mp4](demos/poppy-ergo-jr-demo.mp4)
