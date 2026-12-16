@@ -1,6 +1,8 @@
 __pycache__/
 .ipynb_checkpoints/
-*.dll
+.venv/
 *.mp4
-*.log
+*.avi
+*.dll
+*.pt
 .env

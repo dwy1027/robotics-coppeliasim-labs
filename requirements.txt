@@ -1,0 +1,10 @@
+numpy
+sympy
+matplotlib
+opencv-python
+scipy
+jupyterlab
+ultralytics
+pyzmq
+cbor2
+coppeliasim-zmqremoteapi-client
