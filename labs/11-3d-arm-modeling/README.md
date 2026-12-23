@@ -4,18 +4,18 @@ Inspect imported mesh geometry and a robot simulation scene.
 
 ## Materials
 
+- [3DARM ROBOT/2 brazo3D.ttt](<3DARM ROBOT/2 brazo3D.ttt>)
 - [3DARM ROBOT/obj.mtl](<3DARM ROBOT/obj.mtl>)
 - [3DARM ROBOT/tinker.obj](<3DARM ROBOT/tinker.obj>)
-- [3DARM ROBOT/2 brazo3D.ttt](<3DARM ROBOT/2 brazo3D.ttt>)
 
 ## Run
 
-Use the setup instructions in the repository root. Open the matching scene and notebook; check object paths, ports and relative asset paths before executing cells. Variants are retained for comparison, not asserted to be equivalent.
+Follow the setup instructions in the repository root. Open the matching scene before executing notebook cells, and keep relative asset paths next to the notebook that uses them. Variant files are retained for comparison and are not asserted to be equivalent.
 
 ## Demo
 
-Video to be added by the portfolio owner.
+No demonstration recording is included for this lab.
 
 ## Status
 
-Archived coursework and guided materials; simulator execution has not been revalidated.
+Archived coursework and guided materials. Simulator execution has not been revalidated, and notebooks in this repository were saved without stored outputs.

@@ -1,8 +1,28 @@
+# Python / Jupyter
 __pycache__/
+*.py[cod]
+*$py.class
 .ipynb_checkpoints/
 .venv/
-*.mp4
-*.avi
-*.dll
-*.pt
+venv/
 .env
+.env.*
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# CoppeliaSim legacy remote API files, copied locally from the simulator install
+sim.py
+simConst.py
+remoteApi.so
+remoteApi.dylib
+remoteapi.dll
+
+# Model weights downloaded at runtime
+*.pt
+*.onnx
+runs/
